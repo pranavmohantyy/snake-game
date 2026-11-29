@@ -1,0 +1,1 @@
+# Snake Game\n\nA simple Snake game built using Pygame.\n\n## Features\n- Multiple levels\n- Sound effects\n- High score tracking\n\n## Controls\n- Arrow keys to move the snake\n\n## Installation\n1. Clone the repo\n2. Install Pygame using `pip install pygame`\n3. Run the game with `python snake_game.py`\n\n## High Scores\nScores are saved in highscores.json\n\nEnjoy the game!
